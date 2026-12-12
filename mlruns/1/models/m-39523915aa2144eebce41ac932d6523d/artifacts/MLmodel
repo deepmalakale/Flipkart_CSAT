@@ -1,0 +1,25 @@
+artifact_path: /Users/deepmalakale/Documents/flipkart_csat_mlflow_project/mlruns/1/models/m-39523915aa2144eebce41ac932d6523d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.9
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.2
+    skops_trusted_types:
+    - numpy.dtype
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.1
+model_id: m-39523915aa2144eebce41ac932d6523d
+model_size_bytes: 5592319
+model_uuid: m-39523915aa2144eebce41ac932d6523d
+prompts: null
+run_id: 2c443754ac6d449080c3b466f4f58073
+utc_time_created: '2026-12-12 17:37:02.932683'

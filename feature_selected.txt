@@ -1,0 +1,16 @@
+channel_name
+category
+Sub-category
+Customer_City
+Product_category
+Item_price
+connected_handling_time
+Agent_name
+Tenure Bucket
+Agent Shift
+response_time_minutes
+reported_hour
+reported_day_of_week
+reported_month
+is_weekend
+order_to_issue_hours

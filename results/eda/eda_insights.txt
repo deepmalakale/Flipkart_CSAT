@@ -1,0 +1,3 @@
+EDA completed for valid CSAT scores 1-5.
+Response time is calculated from issue_responded minus Issue_reported at.
+Correlations and group summaries are descriptive, not causal.

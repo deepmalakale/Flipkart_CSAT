@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# MLflow local tracking database
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# Temporary files
+*.log
+.ipynb_checkpoints/

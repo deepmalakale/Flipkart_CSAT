@@ -1,0 +1,4 @@
+Model,CV Accuracy,Best Parameters
+XGBoost,0.6969225076232243,"{'classifier__learning_rate': 0.1, 'classifier__max_depth': 4, 'classifier__n_estimators': 150}"
+Decision Tree,0.6946962416207566,"{'classifier__max_depth': 5, 'classifier__min_samples_leaf': 10}"
+Random Forest,0.6939687159788243,"{'classifier__max_depth': 10, 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 100}"
